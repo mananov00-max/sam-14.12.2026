@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>типо сайт</title>
+</head>
+<body>
+    <h1>Посты</h1>
+    {% for post in posts %}
+        <article>
+            <h2> {{ post.titile }}</h2>
+            <p>{{ post.text }}
+            <small> Опубликовано: {{ post.creared_at }} </small>
+        <article>
+        <hr>
+        {% empty %}
+            <p> Посто какбудтонет </p>
+        {% endfor %}
+</body>
+</html>
